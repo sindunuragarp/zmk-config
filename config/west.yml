@@ -2,8 +2,8 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
-    - name: infely
-      url-base: https://github.com/infely
+    - name: m165437
+      url-base: https://github.com/M165437
     - name: splitkb
       url-base: https://github.com/splitkb
   projects:
@@ -14,8 +14,8 @@ manifest:
     - name: zmk-halcyon-module
       remote: splitkb
       revision: main
-    - name: nice-view-battery
-      remote: infely
+    - name: nice-view-gem
+      remote: m165437
       revision: main
   self:
     path: config
