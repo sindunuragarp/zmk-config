@@ -1,15 +1,13 @@
 manifest:
   remotes:
-    - name: zmkfirmware
-      url-base: https://github.com/zmkfirmware
     - name: m165437
       url-base: https://github.com/M165437
     - name: splitkb
       url-base: https://github.com/splitkb
   projects:
     - name: zmk
-      remote: zmkfirmware
-      revision: main
+      remote: splitkb
+      revision: main+halcyon-fixes
       import: app/west.yml
     - name: zmk-halcyon-module
       remote: splitkb
