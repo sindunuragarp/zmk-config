@@ -4,11 +4,16 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: infely
       url-base: https://github.com/infely
+    - name: splitkb
+      url-base: https://github.com/splitkb
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: v0.3.0
+      revision: main
       import: app/west.yml
+    - name: zmk-halcyon-module
+      remote: splitkb
+      revision: main
     - name: nice-view-battery
       remote: infely
       revision: main
